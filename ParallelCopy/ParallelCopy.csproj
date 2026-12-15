@@ -17,6 +17,7 @@
 並列処理を活用して大規模なメモリコピー操作を高速化する .NET 用高性能ライブラリです。</Description>
     <PackageProjectUrl>https://github.com/YuuSaku153/ParallelCopy</PackageProjectUrl>
     <RepositoryUrl>https://github.com/YuuSaku153/ParallelCopy</RepositoryUrl>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>
