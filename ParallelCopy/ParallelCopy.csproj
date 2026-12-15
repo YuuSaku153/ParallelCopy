@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Version>1.0.0</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Title>YuuSaku.Buffers.ParallelCopy</Title>
+    <Company>-</Company>
+    <Authors>Yuuya Sakurai</Authors>
+    <PackageId>YuuSaku.Buffers.ParallelCopy</PackageId>
+    <Copyright>Copyright (c) 2026 Yuuya Sakurai</Copyright>
+    <Description>A high-performance parallel memory copy library for .NET that utilizes multiple threads to accelerate large memory copy operations.
+並列処理を活用して大規模なメモリコピー操作を高速化する .NET 用高性能ライブラリです。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>

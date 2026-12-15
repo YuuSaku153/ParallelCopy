@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ParallelCopy.Tests/ParallelCopy.Tests.csproj" Id="ae1d525b-0d93-4cda-a067-48c259b74f5c" />
+  <Project Path="ParallelCopy/ParallelCopy.csproj" />
+</Solution>
